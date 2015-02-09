@@ -3,7 +3,7 @@
 At a minimum, you need git and ssh. Your options are:
 
 1. Install Cygwin. `git` and `openssh` are available through Cygwin
-2. Install the official git client for windows, which includes an implementation of `bash` as well as `git`
+2. Install the official git client for windows, which includes an implementation of `bash` and `ssh` as well as `git`
 
 # Provisioning
 
